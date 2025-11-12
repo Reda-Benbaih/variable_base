@@ -1,0 +1,13 @@
+const prompt = require("prompt-sync")();
+let nbr1 = prompt("entrer le premier nombre :");
+let nbr2 = prompt("entrer le deuxieme nombre :");
+let somme = (nbr1 + nbr2);
+let dif = nbr1 - nbr2;
+let produit = nbr1 * nbr2;
+let div = nbr1 / nbr2;
+let modul = nbr1 % nbr2;
+console.log("la somme est : ",somme);
+console.log("la difference est : ",dif);
+console.log("le produit est : ",produit);
+console.log("la division est : ",div);
+console.log("le modulant est : ",modul);
